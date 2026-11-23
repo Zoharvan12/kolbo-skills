@@ -1,5 +1,5 @@
 ---
-version: 0.9.39
+version: 0.9.40
 name: kolbo-viral-recreate
 description: |
   Recreate the format of a viral reel, TikTok or Short with Kolbo: the user
