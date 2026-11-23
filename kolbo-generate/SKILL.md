@@ -1,5 +1,5 @@
 ---
-version: 0.9.40
+version: 0.9.41
 name: kolbo-generate
 description: |
   Generate any image / video / music / TTS / sound / 3D content via the Kolbo AI

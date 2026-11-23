@@ -1,5 +1,5 @@
 ---
-version: 0.9.40
+version: 0.9.41
 name: kolbo-transcription
 description: |
   Transcribe audio/video into text + SRT subtitles + word-by-word SRT, and route

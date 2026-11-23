@@ -1,5 +1,5 @@
 ---
-version: 0.9.40
+version: 0.9.41
 name: kolbo-html-artifacts
 description: |
   Build distinctive, production-grade HTML artifacts — slide decks /
