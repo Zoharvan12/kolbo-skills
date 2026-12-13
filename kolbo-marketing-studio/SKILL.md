@@ -1,5 +1,5 @@
 ---
-version: 0.9.49
+version: 0.9.50
 name: kolbo-marketing-studio
 description: |
   Generate branded ad VIDEO — UGC, unboxing, tutorial, product review, TV spot,

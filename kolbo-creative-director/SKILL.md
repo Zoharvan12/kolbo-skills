@@ -1,5 +1,5 @@
 ---
-version: 0.9.49
+version: 0.9.50
 name: kolbo-creative-director
 description: |
   Generate 2–8 related image OR video outputs from one brief — storyboards, ad
