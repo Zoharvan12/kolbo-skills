@@ -1,5 +1,5 @@
 ---
-version: 0.9.50
+version: 0.9.51
 name: kolbo-filmmaking
 description: |
   Direct AI films end to end — script development, production bible, recurring
