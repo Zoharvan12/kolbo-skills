@@ -1,5 +1,5 @@
 ---
-version: 0.9.52
+version: 0.9.53
 name: kolbo-product-photoshoot
 description: |
   Generate brand-quality product images across 10 specialized modes:

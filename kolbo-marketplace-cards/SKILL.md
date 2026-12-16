@@ -1,5 +1,5 @@
 ---
-version: 0.9.52
+version: 0.9.53
 name: kolbo-marketplace-cards
 description: |
   Generate marketplace listing visuals for Amazon / Shopify / eBay / Etsy /

@@ -1,5 +1,5 @@
 ---
-version: 0.9.52
+version: 0.9.53
 name: kolbo-micro-drama
 description: |
   Create a vertical micro-drama or short-form drama series in Kolbo.AI,
