@@ -1,5 +1,5 @@
 ---
-version: 0.9.53
+version: 0.9.54
 name: kolbo-music
 description: |
   Generate music via Kolbo — primarily Suno + variants. Full songs, lyrics,
@@ -343,6 +343,7 @@ If the user is in any language other than English, explanations in their languag
 - [blocking-continuity](references/blocking-continuity.md)
 - [cinematography](references/cinematography.md)
 - [directing-document](references/directing-document.md)
+- [failure-catalog](references/failure-catalog.md)
 - [physics-action](references/physics-action.md)
 - [production-bible](references/production-bible.md)
 - [prompt-contracts](references/prompt-contracts.md)
@@ -359,6 +360,7 @@ If the user is in any language other than English, explanations in their languag
 - [seedance25](references/seedance25.md)
 - [cost-and-validation](references/cost-and-validation.md)
 - [dtc-ads](references/dtc-ads.md)
+- [edit-quality](references/edit-quality.md)
 - [filmmaking](references/filmmaking.md)
 - [marketing-studio](references/marketing-studio.md)
 - [marketplace-cards](references/marketplace-cards.md)

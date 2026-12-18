@@ -1,5 +1,5 @@
 ---
-version: 0.9.53
+version: 0.9.54
 name: kolbo-micro-drama
 description: |
   Create a vertical micro-drama or short-form drama series in Kolbo.AI,
@@ -245,6 +245,7 @@ Any agent connected to the Kolbo MCP can run this workflow end to end: Kobi in t
 - [blocking-continuity](references/blocking-continuity.md)
 - [cinematography](references/cinematography.md)
 - [directing-document](references/directing-document.md)
+- [failure-catalog](references/failure-catalog.md)
 - [physics-action](references/physics-action.md)
 - [production-bible](references/production-bible.md)
 - [prompt-contracts](references/prompt-contracts.md)
@@ -261,6 +262,7 @@ Any agent connected to the Kolbo MCP can run this workflow end to end: Kobi in t
 - [seedance25](references/seedance25.md)
 - [cost-and-validation](references/cost-and-validation.md)
 - [dtc-ads](references/dtc-ads.md)
+- [edit-quality](references/edit-quality.md)
 - [filmmaking](references/filmmaking.md)
 - [marketing-studio](references/marketing-studio.md)
 - [marketplace-cards](references/marketplace-cards.md)

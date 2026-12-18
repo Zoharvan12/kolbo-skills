@@ -1,5 +1,5 @@
 ---
-version: 0.9.53
+version: 0.9.54
 name: kolbo-dtc-ads
 description: |
   Compose a brand ad IMAGE from 5 building blocks: brand kit + ad format
@@ -314,6 +314,7 @@ Default-to-cheapest when the user hasn't expressed a quality intent and the diff
 - [blocking-continuity](references/blocking-continuity.md)
 - [cinematography](references/cinematography.md)
 - [directing-document](references/directing-document.md)
+- [failure-catalog](references/failure-catalog.md)
 - [physics-action](references/physics-action.md)
 - [production-bible](references/production-bible.md)
 - [prompt-contracts](references/prompt-contracts.md)
@@ -330,6 +331,7 @@ Default-to-cheapest when the user hasn't expressed a quality intent and the diff
 - [seedance25](references/seedance25.md)
 - [cost-and-validation](references/cost-and-validation.md)
 - [dtc-ads](references/dtc-ads.md)
+- [edit-quality](references/edit-quality.md)
 - [filmmaking](references/filmmaking.md)
 - [marketing-studio](references/marketing-studio.md)
 - [marketplace-cards](references/marketplace-cards.md)

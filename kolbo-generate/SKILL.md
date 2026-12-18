@@ -1,5 +1,5 @@
 ---
-version: 0.9.53
+version: 0.9.54
 name: kolbo-generate
 description: |
   Generate any image / video / music / TTS / sound / 3D content via the Kolbo AI
@@ -357,6 +357,7 @@ Never generate shot frames or keyframes first and animate them (founder rule, 20
 - [blocking-continuity](references/blocking-continuity.md)
 - [cinematography](references/cinematography.md)
 - [directing-document](references/directing-document.md)
+- [failure-catalog](references/failure-catalog.md)
 - [physics-action](references/physics-action.md)
 - [production-bible](references/production-bible.md)
 - [prompt-contracts](references/prompt-contracts.md)
@@ -376,6 +377,7 @@ Never generate shot frames or keyframes first and animate them (founder rule, 20
 - [audio-stems](references/audio-stems.md)
 - [cost-and-validation](references/cost-and-validation.md)
 - [dtc-ads](references/dtc-ads.md)
+- [edit-quality](references/edit-quality.md)
 - [filmmaking](references/filmmaking.md)
 - [flow](references/flow.md)
 - [marketing-studio](references/marketing-studio.md)

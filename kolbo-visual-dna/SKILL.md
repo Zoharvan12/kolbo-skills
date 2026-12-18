@@ -1,5 +1,5 @@
 ---
-version: 0.9.53
+version: 0.9.54
 name: kolbo-visual-dna
 description: |
   Train a Visual DNA — a personalized model that captures the visual identity
@@ -483,6 +483,7 @@ These are multi-panel grids laid out side by side — front, back, left, right, 
 - [blocking-continuity](references/blocking-continuity.md)
 - [cinematography](references/cinematography.md)
 - [directing-document](references/directing-document.md)
+- [failure-catalog](references/failure-catalog.md)
 - [physics-action](references/physics-action.md)
 - [production-bible](references/production-bible.md)
 - [prompt-contracts](references/prompt-contracts.md)
@@ -499,6 +500,7 @@ These are multi-panel grids laid out side by side — front, back, left, right, 
 - [seedance25](references/seedance25.md)
 - [cost-and-validation](references/cost-and-validation.md)
 - [dtc-ads](references/dtc-ads.md)
+- [edit-quality](references/edit-quality.md)
 - [filmmaking](references/filmmaking.md)
 - [marketing-studio](references/marketing-studio.md)
 - [marketplace-cards](references/marketplace-cards.md)

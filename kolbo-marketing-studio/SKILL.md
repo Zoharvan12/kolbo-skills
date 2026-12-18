@@ -1,5 +1,5 @@
 ---
-version: 0.9.53
+version: 0.9.54
 name: kolbo-marketing-studio
 description: |
   Generate branded ad VIDEO — UGC, unboxing, tutorial, product review, TV spot,
@@ -411,6 +411,7 @@ Audio: full mix — dialogue + score + SFX. Music: {genre/tempo}.
 - [blocking-continuity](references/blocking-continuity.md)
 - [cinematography](references/cinematography.md)
 - [directing-document](references/directing-document.md)
+- [failure-catalog](references/failure-catalog.md)
 - [physics-action](references/physics-action.md)
 - [production-bible](references/production-bible.md)
 - [prompt-contracts](references/prompt-contracts.md)
@@ -427,6 +428,7 @@ Audio: full mix — dialogue + score + SFX. Music: {genre/tempo}.
 - [seedance25](references/seedance25.md)
 - [cost-and-validation](references/cost-and-validation.md)
 - [dtc-ads](references/dtc-ads.md)
+- [edit-quality](references/edit-quality.md)
 - [filmmaking](references/filmmaking.md)
 - [marketing-studio](references/marketing-studio.md)
 - [marketplace-cards](references/marketplace-cards.md)
