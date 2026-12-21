@@ -1,5 +1,5 @@
 ---
-version: 0.9.56
+version: 0.9.57
 name: kolbo-music
 description: |
   Generate music via Kolbo — primarily Suno + variants. Full songs, lyrics,
