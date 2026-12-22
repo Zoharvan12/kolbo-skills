@@ -1,5 +1,5 @@
 ---
-version: 0.9.57
+version: 0.9.58
 name: kolbo-visual-dna
 description: |
   Train a Visual DNA — a personalized model that captures the visual identity
